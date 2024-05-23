@@ -102,23 +102,6 @@ console.log(eval(s2.valueOf())); // devuelve el número 4
 
 ### [Notación de escape](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String#notaci%C3%B3n_de_escape)
 
-Los caracteres especiales se pueden codificar mediante notación de escape:
-
-**Código | Salida**
-\XXX (donde XXX es de 1 a 3 dígitos octales; rango de 0-377) | Punto de código Unicode/carácter ISO-8859-1 entre U+0000 y U+00FF
-\' | Comilla sencilla
-\" | Comilla doble
-\\ | Barra inversa
-\n | Nueva línea
-\r | Retorno de carro
-\v | Tabulación vertical
-\t | Tabulación
-\b | Retroceso
-\f | Avance de página
-\uXXXX (donde XXXX son 4 dígitos hexadecimales; rango de 0x0000-0xFFFF) | Unidad de código UTF-16/punto de código Unicode entre U+0000 y U+FFFF
-\u{X} ... \u{XXXXXX} (donde X…XXXXXX es de 1 a 6 dígitos hexadecimales; rango de 0x0-0x10FFFF) | Unidad de código UTF-32/punto de código Unicode entre U+0000 y U+10FFFF
-\xXX (donde XX son 2 dígitos hexadecimales; rango de 0x00-0xFF) | Punto de código Unicode/carácter ISO-8859-1 entre U+0000 y U+00FF
-
 
 ### [Cadenas literales largas](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String#cadenas_literales_largas)
 
@@ -174,5 +157,15 @@ Devuelve una cadena creada a partir de una plantilla literal sin formato.
 
 
 ### [Propiedades de la instancia](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String#propiedades_de_la_instancia)
-[String.prototype.length](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String/length)
+
+[```String.prototype.length```](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String/length)
 Refleja la length de la cadena. Solo lectura.
+
+
+### [Métodos de instancia](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String#m%C3%A9todos_de_instancia)
+
+### [Ejemplos](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String#ejemplos)
+
+### [Especificaciones](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String#especificaciones)
+
+### [Compatibilidad con navegadores](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String#compatibilidad_con_navegadores)

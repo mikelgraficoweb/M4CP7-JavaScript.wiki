@@ -1,6 +1,6 @@
 Welcome to the M4CP7-JavaScript wiki!
 
-1. ¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?  
+1. ¿Qué diferencia a JavaScript de cualquier otro lenguaje de programación?  
 2. ¿Cuáles son algunos tipos de datos JS?  
 3. ¿Cuáles son las tres funciones de String en JS?  
 4. ¿Qué es un condicional?  
